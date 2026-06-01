@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Ventas por Categoría en Tienda de Abarrotes</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2">Control de Ventas por Categoría en Tienda de Abarrotes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dimensión ...</td>
+                <td>
+                    <select id="id-select-ventas">
+                        <option value="5" selected>5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <button id="id-btn-cargar-ventas">Cargar Ventas</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-presentar-ventas">Presentar Ventas</button>
+                </td>
+                <td>
+                    <textarea id="id-listado-ventas" rows="5" readonly>
+                    </textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-superiores">Categorías Superiores</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-superiores" readonly>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-criticas">Ventas Críticas</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-criticas" readonly>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-porcentajes">Porcentajes</button>
+                </td>
+                <td>
+                    <textarea id="id-listado-porcentajes" rows="8" readonly>
+                    </textarea>
+                </td>
+            </tr>
+        </tbody>
+        <tfoot></tfoot>
+    </table>
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>

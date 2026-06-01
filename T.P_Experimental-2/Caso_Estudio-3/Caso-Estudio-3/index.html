@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Envíos por Zona en Agencia de Mensajería</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2">Control de Envíos por Zona en Agencia de Mensajería</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dimensión Zonas</td>
+                <td>
+                    <select id="id-select-ejemplo">
+                        <option value="5" selected>5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <button id="id-btn-cargar-ejemplo">Cargar Envíos</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-presentar-ejemplo">Presentar</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-listado-ejemplo" rows="3" readonly></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                     <button id="id-btn-presentar-zonas"> Presentar Zonas </button>
+                </td>
+                <td>
+                    <textarea id="id-txt-zonas" rows="2" readonly></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-total">Total envíos</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-total" readonly>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-promedio">Promedio</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-promedio" readonly>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-superior">Zonas sobre Promedio</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-superior" readonly>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-critico">Servicio Crítico</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-critico" readonly>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-porcentaje">Porcentajes</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-porcentaje" rows="5" readonly></textarea>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
